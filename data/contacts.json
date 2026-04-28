@@ -1,0 +1,23 @@
+{
+  "all": {
+    "id": "all",
+    "name": "所有联系人",
+    "groupIds": []
+  },
+  "1cdd1e34-4d87-43f6-a2ab-2c35f08cd1f6": {
+    "id": "1cdd1e34-4d87-43f6-a2ab-2c35f08cd1f6",
+    "name": "张三",
+    "phone": "1234567",
+    "mobile": "1234567",
+    "imTool": "",
+    "imAccount": "",
+    "email": "3423",
+    "personalWebsite": "",
+    "birthday": "2018-04-28 00:00:00",
+    "company": "",
+    "homeAddress": "",
+    "zipCode": "",
+    "groupIds": [],
+    "notes": ""
+  }
+}

@@ -65,7 +65,7 @@ public class GroupDAO {
     }
 
     public boolean addGroup(Group group){
-        if(group == null || group.getId() == null || !groups.containsKey(group.getId())){
+        if(group == null || group.getId() == null || groups.containsKey(group.getId())){
             return false;
         }
         groups.put(group.getId(), group);

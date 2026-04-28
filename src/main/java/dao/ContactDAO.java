@@ -18,9 +18,7 @@ public class ContactDAO {
 
     public ContactDAO() {
         this.gson = new GsonBuilder().setDateFormat("yyyy-MM-dd HH:mm:ss").setPrettyPrinting().create();
-
         this.contacts = new ConcurrentHashMap<>();
-
         loadData();
     }
 
@@ -74,23 +72,27 @@ public class ContactDAO {
         return true;
     }
 
-    public boolean deleteContact(Contact contact){
-        if(contact == null || !contacts.containsKey(contact.getId())){
+    public boolean deleteContact(String id){
+        if(id == null || !contacts.containsKey(id)){
             return false;
         }
-        contacts.remove(contact.getId());
+        contacts.remove(id);
         saveData();
         return true;
+    }
+
+    public Contact getContact(String id){
+        return contacts.get(id);
     }
 
     public List<Contact> getAllContacts(){
         return new ArrayList<>(contacts.values());
     }
 
-    public List<Contact> getContactsByName(String groupId){
+    public List<Contact> getContactsByGroup(String groupId){
         List <Contact> result = new ArrayList<>();
         for(Contact contact : contacts.values()){
-            if(contact.isInGroupId(groupId)){
+            if(contact.isInGroup(groupId)){
                 result.add(contact);
             }
         }
